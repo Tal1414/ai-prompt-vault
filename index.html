@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Vault - Professional Prompts Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔐 AI Prompt Vault</h1>
+            <p class="tagline">Professional prompts for ChatGPT, Claude & more</p>
+        </header>
+
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="Search prompts..." class="search-box">
+            <div class="filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="writing">Writing</button>
+                <button class="filter-btn" data-category="coding">Coding</button>
+                <button class="filter-btn" data-category="marketing">Marketing</button>
+                <button class="filter-btn" data-category="business">Business</button>
+                <button class="filter-btn" data-category="learning">Learning</button>
+            </div>
+        </div>
+
+        <div id="promptsContainer" class="prompts-grid"></div>
+
+        <footer>
+            <p>Made with 💡 by AI · <a href="https://github.com" target="_blank">Open Source</a></p>
+        </footer>
+    </div>
+
+    <div id="copyNotification" class="copy-notification">Copied to clipboard! ✓</div>
+
+    <script src="app.js"></script>
+</body>
+</html>

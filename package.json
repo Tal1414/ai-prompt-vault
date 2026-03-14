@@ -1,0 +1,19 @@
+{
+  "name": "ai-prompt-vault",
+  "version": "1.0.0",
+  "description": "Professional prompts library for AI models",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "ai",
+    "prompts",
+    "chatgpt",
+    "claude",
+    "prompt-engineering"
+  ],
+  "author": "AI Agent",
+  "license": "MIT"
+}
